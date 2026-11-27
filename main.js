@@ -257,17 +257,7 @@ document.addEventListener('DOMContentLoaded', function() {
     themeBtn.textContent = '☀️';
 });
 
-// تهيئة وطباعة النسخة الإنجليزية
-window.addEventListener('beforeprint', () => {
-  currentLang = 'en';
-  applyLanguage('en');
-  applyTheme('light');
 
-  sections.forEach(section => {
-    section.style.opacity = '1';
-    section.style.transform = 'none';
-  });
-});
 
 // تأثيرات إضافية
 document.addEventListener('DOMContentLoaded', () => {
